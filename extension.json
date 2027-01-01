@@ -1,0 +1,100 @@
+{
+	"name": "WandaStudio",
+	"version": "0.1.0",
+	"author": [
+		"Sanjai Siddharthan"
+	],
+	"url": "https://www.mediawiki.org/wiki/Extension:WandaStudio",
+	"descriptionmsg": "wandastudio-desc",
+	"license-name": "GPL-2.0-or-later",
+	"type": "specialpage",
+	"requires": {
+		"MediaWiki": ">= 1.42.0",
+		"extensions": {
+			"Wanda": "*"
+		}
+	},
+	"MessagesDirs": {
+		"WandaStudio": [
+			"i18n"
+		]
+	},
+	"ExtensionMessagesFiles": {
+		"WandaStudioAlias": "WandaStudio_Aliases.php"
+	},
+	"AutoloadNamespaces": {
+		"MediaWiki\\Extension\\WandaStudio\\": "includes/"
+	},
+	"SpecialPages": {
+		"WandaStudio": "MediaWiki\\Extension\\WandaStudio\\Specials\\SpecialWandaStudio"
+	},
+	"APIModules": {
+		"wandastudio": "MediaWiki\\Extension\\WandaStudio\\ApiWandaStudio"
+	},
+	"AvailableRights": [
+		"wanda-studio"
+	],
+	"GroupPermissions": {
+		"*": {
+			"wanda-studio": true
+		}
+	},
+	"ResourceModules": {
+		"ext.wandastudio": {
+			"class": "MediaWiki\\ResourceLoader\\CodexModule",
+			"packageFiles": [
+				"resources/init.js",
+				"resources/formatters.js",
+				"resources/components/StudioApp.vue",
+				{
+					"name": "icons.json",
+					"callback": "MediaWiki\\ResourceLoader\\CodexModule::getIcons",
+					"callbackParam": [
+						"cdxIconArticles",
+						"cdxIconAdd",
+						"cdxIconClose",
+						"cdxIconTrash",
+						"cdxIconCopy",
+						"cdxIconCheck",
+						"cdxIconDownload",
+						"cdxIconVolumeUp",
+						"cdxIconArticle",
+						"cdxIconHelpNotice",
+						"cdxIconHistory",
+						"cdxIconReference"
+					]
+				}
+			],
+			"styles": [
+				"resources/styles/studio.css"
+			],
+			"dependencies": [
+				"mediawiki.api",
+				"mediawiki.util",
+				"vue"
+			],
+			"codexComponents": [
+				"CdxAccordion",
+				"CdxButton",
+				"CdxCheckbox",
+				"CdxDialog",
+				"CdxIcon",
+				"CdxInfoChip",
+				"CdxTab",
+				"CdxTabs",
+				"CdxTextInput",
+				"CdxTextArea",
+				"CdxMessage",
+				"CdxProgressBar"
+			],
+			"messages": [
+				"wandastudio-title"
+			]
+		}
+	},
+	"ResourceFileModulePaths": {
+		"localBasePath": "",
+		"remoteExtPath": "WandaStudio"
+	},
+	"manifest_version": 2
+}

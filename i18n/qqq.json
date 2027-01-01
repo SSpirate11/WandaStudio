@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Sanjai Siddharthan"
+		]
+	},
+	"wandastudio-desc": "{{desc|name=WandaStudio|url=https://www.mediawiki.org/wiki/Extension:WandaStudio}}",
+	"wandastudio-title": "Title of Special:WandaStudio",
+	"right-wanda-studio": "{{doc-right|wanda-studio}}",
+	"action-wanda-studio": "{{doc-action|wanda-studio}}",
+	"apihelp-wandastudio-summary": "{{doc-apihelp-summary|wandastudio}}",
+	"apihelp-wandastudio-param-mode": "{{doc-apihelp-param|wandastudio|mode}}",
+	"apihelp-wandastudio-param-pages": "{{doc-apihelp-param|wandastudio|pages}}",
+	"apihelp-wandastudio-param-category": "{{doc-apihelp-param|wandastudio|category}}",
+	"apihelp-wandastudio-param-question": "{{doc-apihelp-param|wandastudio|question}}",
+	"apihelp-wandastudio-param-focus": "{{doc-apihelp-param|wandastudio|focus}}",
+	"apihelp-wandastudio-param-audioformat": "{{doc-apihelp-param|wandastudio|audioformat}}",
+	"apihelp-wandastudio-param-history": "{{doc-apihelp-param|wandastudio|history}}"
+}

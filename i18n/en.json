@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Sanjai Siddharthan"
+		]
+	},
+	"wandastudio-desc": "Multi-source research dialogue, briefing docs, study guides, timelines, mind maps, and audio podcasts built on Wanda",
+	"wandastudio-title": "Wanda Studio",
+	"right-wanda-studio": "Use Wanda Studio to synthesize and query selected wiki pages",
+	"action-wanda-studio": "use Wanda Studio",
+	"apihelp-wandastudio-summary": "Generate source-grounded Q&A, briefing docs, study guides, timelines, mind maps, or audio overviews from selected wiki pages.",
+	"apihelp-wandastudio-param-mode": "Synthesis mode: briefing, faq, timeline, mindmap, audio, or qa.",
+	"apihelp-wandastudio-param-pages": "Newline- or pipe-separated list of wiki page titles to use as sources.",
+	"apihelp-wandastudio-param-category": "Optional wiki Category name whose pages should be included as sources.",
+	"apihelp-wandastudio-param-question": "Question to answer when mode is qa.",
+	"apihelp-wandastudio-param-focus": "Optional topic or stylistic guidance for studio output.",
+	"apihelp-wandastudio-param-audioformat": "Audio overview format when mode is audio: deep_dive, debate, or brief.",
+	"apihelp-wandastudio-param-history": "Optional JSON-encoded recent conversation history for multi-turn qa follow-ups."
+}
