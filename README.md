@@ -18,7 +18,7 @@ Built with **Wikimedia Codex** and Vue 3, WandaStudio lets wiki readers and edit
 
 ## Requirements
 
-- MediaWiki `>= 1.42.0`
+- MediaWiki `>= 1.43.0` (1.43 LTS and newer)
 - [Extension:Wanda](https://www.mediawiki.org/wiki/Extension:Wanda) installed and configured
 
 ## Installation

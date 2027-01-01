@@ -2,7 +2,7 @@
 
 namespace MediaWiki\Extension\WandaStudio;
 
-use ApiBase;
+use MediaWiki\Api\ApiBase;
 use MediaWiki\Extension\Wanda\LLMClient;
 use Wikimedia\ParamValidator\ParamValidator;
 

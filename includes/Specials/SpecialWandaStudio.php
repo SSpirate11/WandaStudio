@@ -3,7 +3,8 @@
 namespace MediaWiki\Extension\WandaStudio\Specials;
 
 use MediaWiki\MediaWikiServices;
-use SpecialPage;
+use MediaWiki\SpecialPage\SpecialPage;
+use MediaWiki\Title\Title;
 
 class SpecialWandaStudio extends SpecialPage {
 	public function __construct() {
@@ -34,7 +35,7 @@ class SpecialWandaStudio extends SpecialPage {
 		$user = $this->getUser();
 		$suggestedPages = [];
 		foreach ( $res as $row ) {
-			$title = \MediaWiki\Title\Title::makeTitleSafe( NS_MAIN, $row->page_title );
+			$title = Title::makeTitleSafe( NS_MAIN, $row->page_title );
 			if ( $title && $permMgr->userCan( 'read', $user, $title ) ) {
 				$suggestedPages[] = $title->getPrefixedText();
 			}

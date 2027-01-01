@@ -2,12 +2,12 @@
 
 namespace MediaWiki\Extension\WandaStudio;
 
+use MediaWiki\Content\TextContent;
 use MediaWiki\Context\IContextSource;
 use MediaWiki\MediaWikiServices;
 use MediaWiki\Revision\RevisionRecord;
 use MediaWiki\Revision\SlotRecord;
 use MediaWiki\Title\Title;
-use TextContent;
 
 /**
  * Collects bounded, permission-checked wiki page text for Wanda Studio.
